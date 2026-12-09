@@ -65,15 +65,15 @@ section{padding:110px 0;position:relative;scroll-margin-top:70px}
 @media(max-width:1200px){.nav .bar{margin:0 16px}}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
 .psi{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#2f6b4d,var(--moss));border:1px solid rgba(184,224,122,.45);font-family:var(--serif);font-size:22px;color:var(--lime);line-height:1}
-.brand b{font-weight:600;font-size:15px;display:block;line-height:1.1}
+.brand span{white-space:nowrap}.brand b{font-weight:600;font-size:15px;display:block;line-height:1.1}
 .brand small{font-size:11px;color:#9fb5a8;letter-spacing:.04em}
 .nav .links{margin-left:auto;display:flex;gap:4px}
-.nav .links a{font-size:14px;color:#c4d3ca;text-decoration:none;padding:8px 13px;border-radius:999px;transition:.2s}
+.nav .links a{white-space:nowrap;font-size:14px;color:#c4d3ca;text-decoration:none;padding:8px 13px;border-radius:999px;transition:.2s}
 .nav .links a:hover{background:rgba(255,255,255,.07);color:#fff}
 .nav .btn{padding:11px 18px;font-size:14px}
 .burger{display:none;margin-left:auto;background:none;border:1px solid var(--gline);color:#fff;width:42px;height:42px;border-radius:50%;cursor:pointer}
 .mmenu{display:none}
-@media(max-width:900px){
+@media(max-width:1080px){
   .nav .links,.nav .bar>.btn{display:none}.burger{display:grid;place-items:center}
   .mmenu{pointer-events:auto;display:block;margin:8px 16px 0;border-radius:22px;background:rgba(8,22,15,.94);border:1px solid var(--gline);backdrop-filter:blur(18px);max-height:0;overflow:hidden;transition:max-height .35s var(--ease)}
   .mmenu.on{max-height:420px}
@@ -108,7 +108,8 @@ section{padding:110px 0;position:relative;scroll-margin-top:70px}
 .chipf{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 15px;border-radius:16px;background:rgba(10,30,21,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--gline);font-size:13px;color:#e6efe9;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
 .chipf small{display:block;color:#93a99c;font-size:11px}
 .chipf b{font-weight:600}
-.chipf.a{left:-46px;top:16%}.chipf.b{right:-36px;bottom:20%;animation-delay:-3s}
+.chipf.a{left:-46px;top:16%}.chipf.b{right:-36px;bottom:20%;animation-delay:-3s;white-space:nowrap}
+@media(max-width:1180px){.chipf.b{right:-10px}}
 .chipf .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(127,224,182,.18);animation:pulse 2s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(127,224,182,0)}}
 @keyframes bob{50%{transform:translateY(-8px)}}
