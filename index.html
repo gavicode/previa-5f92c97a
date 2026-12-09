@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Wagner de Souza Silva — Psicólogo Clínico (CRP 05/50640) | Terapia Online</title>
+<meta name="description" content="Psicólogo clínico com mais de 10 anos de experiência. Terapia online acolhedora e baseada em evidências (TCC), para brasileiros no Brasil e na Austrália."/>
+<!-- PROTÓTIPO para apresentação ao cliente: fora dos buscadores até a aprovação -->
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="theme-color" content="#08160f"/>
+<meta property="og:title" content="Wagner de Souza Silva — Psicólogo Clínico"/>
+<meta property="og:description" content="Terapia online acolhedora, ética e baseada em evidências. Brasil e Austrália."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="assets/wagner.jpg"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231B4332'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23B8E07A' font-family='Georgia'%3E%CE%A8%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Wagner de Souza Silva — Psicólogo Clínico","description":"Psicoterapia online baseada em evidências (TCC) para brasileiros no Brasil e na Austrália.","areaServed":["Brasil","Austrália"],"image":"assets/wagner.jpg","sameAs":["https://www.instagram.com/psicologowagnersilva/","https://www.threads.com/@psicologowagnersilva"],"founder":{"@type":"Person","name":"Wagner de Souza Silva","jobTitle":"Psicólogo Clínico","identifier":"CRP 05/50640","knowsAbout":["Terapia Cognitivo-Comportamental","Neuropsicologia","Ansiedade","Depressão","Saúde mental de expatriados"]}}
+</script>
+<style>
+:root{
+  --ink:#0b1a13;--ink2:#33463c;--mut:#66776d;
+  --sand:#f4f1ea;--sand2:#ebe5d8;--line:#e1d9c8;
+  --forest:#08160f;--forest2:#0d2219;--moss:#1B4332;--moss2:#24583f;
+  --lime:#b8e07a;--mint:#7fe0b6;--gold:#d9c48f;
+  --glass:rgba(255,255,255,.06);--gline:rgba(255,255,255,.12);
+  --r:22px;--ease:cubic-bezier(.2,.7,.2,1);
+  --serif:"Instrument Serif",Georgia,serif;--sans:Inter,"Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--sand);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:400}
+.serif{font-family:var(--serif)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--moss2)}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor;opacity:.6}
+.dark .eyebrow{color:var(--lime)}
+.h2{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spacing:-.01em;margin:14px 0 14px}
+.h2 em{font-style:italic;color:var(--moss2)}
+.dark .h2 em{color:var(--lime)}
+.lead{font-size:17px;color:var(--ink2);max-width:600px}
+.dark{background:var(--forest);color:#e6efe9}
+.dark .lead{color:#a9bdb1}
+section{padding:110px 0;position:relative;scroll-margin-top:70px}
+@media(max-width:760px){section{padding:76px 0}}
+
+/* botões */
+.btn{--bg:var(--lime);font:600 15px var(--sans);cursor:pointer;border:0;border-radius:999px;padding:15px 24px;background:var(--bg);color:#0b1a13;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .2s;box-shadow:0 0 0 0 rgba(184,224,122,.0)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(184,224,122,.55)}
+.btn .arr{transition:transform .25s var(--ease)}.btn:hover .arr{transform:translateX(3px)}
+.btn.dark-btn{--bg:var(--moss);color:#fff}.btn.dark-btn:hover{box-shadow:0 10px 30px -10px rgba(27,67,50,.6)}
+.btn.ghost{background:transparent;color:inherit;border:1px solid var(--gline)}
+.btn.ghost:hover{background:rgba(255,255,255,.06);box-shadow:none}
+.btn.ghost.light{border-color:#cfc5b0}.btn.ghost.light:hover{background:#fff}
+
+/* nav */
+.nav{position:fixed;top:16px;left:0;right:0;z-index:40;pointer-events:none}
+.nav .bar{pointer-events:auto;max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px 10px 10px 18px;border-radius:999px;background:rgba(8,22,15,.55);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border:1px solid var(--gline);color:#e6efe9;transition:background .3s}
+.nav.solid .bar{background:rgba(8,22,15,.85)}
+@media(max-width:1200px){.nav .bar{margin:0 16px}}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.psi{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#2f6b4d,var(--moss));border:1px solid rgba(184,224,122,.45);font-family:var(--serif);font-size:22px;color:var(--lime);line-height:1}
+.brand b{font-weight:600;font-size:15px;display:block;line-height:1.1}
+.brand small{font-size:11px;color:#9fb5a8;letter-spacing:.04em}
+.nav .links{margin-left:auto;display:flex;gap:4px}
+.nav .links a{font-size:14px;color:#c4d3ca;text-decoration:none;padding:8px 13px;border-radius:999px;transition:.2s}
+.nav .links a:hover{background:rgba(255,255,255,.07);color:#fff}
+.nav .btn{padding:11px 18px;font-size:14px}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--gline);color:#fff;width:42px;height:42px;border-radius:50%;cursor:pointer}
+.mmenu{display:none}
+@media(max-width:900px){
+  .nav .links,.nav .bar>.btn{display:none}.burger{display:grid;place-items:center}
+  .mmenu{pointer-events:auto;display:block;margin:8px 16px 0;border-radius:22px;background:rgba(8,22,15,.94);border:1px solid var(--gline);backdrop-filter:blur(18px);max-height:0;overflow:hidden;transition:max-height .35s var(--ease)}
+  .mmenu.on{max-height:420px}
+  .mmenu:not(.on){border-width:0}
+  .mmenu a{display:block;padding:14px 22px;color:#dfe9e3;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)}
+  .mmenu .btn{margin:14px 16px 16px;width:calc(100% - 32px);justify-content:center}
+}
+
+/* hero */
+.hero{min-height:100vh;padding:150px 0 90px;overflow:hidden;display:flex;align-items:center}
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:620px;height:620px;background:#1f6b48;left:-160px;top:-120px}
+.aurora i:nth-child(2){width:520px;height:520px;background:#5d8f2e;right:-120px;top:10%;opacity:.35;animation-duration:28s}
+.aurora i:nth-child(3){width:460px;height:460px;background:#0f8a6a;left:35%;bottom:-220px;opacity:.4;animation-duration:32s}
+@keyframes float{to{transform:translate(60px,40px) scale(1.12)}}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 72%);-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 72%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;width:100%}
+.hero h1{font-family:var(--serif);font-size:clamp(48px,7vw,92px);line-height:.98;letter-spacing:-.02em;margin:22px 0 22px;color:#f3f7f4}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,var(--lime),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:18px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.stats{display:flex;gap:34px;margin-top:46px;padding-top:26px;border-top:1px solid var(--gline);flex-wrap:wrap}
+.stats div{font-size:13px;color:#93a99c}.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:36px;color:#fff;line-height:1.1}
+.photo{position:relative;justify-self:center;width:min(420px,100%)}
+.photo .frame{position:relative;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;border:1px solid rgba(184,224,122,.35);box-shadow:0 40px 90px -30px rgba(0,0,0,.7),0 0 0 10px rgba(255,255,255,.03)}
+.photo .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.photo .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,22,15,.55))}
+.ring{position:absolute;inset:-18px;border-radius:999px 999px 36px 36px;border:1px solid rgba(184,224,122,.22);pointer-events:none;animation:glow 5s ease-in-out infinite}
+@keyframes glow{50%{border-color:rgba(184,224,122,.5);box-shadow:0 0 40px -6px rgba(184,224,122,.35)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chipf{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 15px;border-radius:16px;background:rgba(10,30,21,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--gline);font-size:13px;color:#e6efe9;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
+.chipf small{display:block;color:#93a99c;font-size:11px}
+.chipf b{font-weight:600}
+.chipf.a{left:-46px;top:16%}.chipf.b{right:-36px;bottom:20%;animation-delay:-3s}
+.chipf .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(127,224,182,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(127,224,182,0)}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media(max-width:900px){
+  .hero{min-height:auto;padding:130px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  .photo{width:min(340px,82%);order:-1}
+  .stats{gap:22px 28px}
+  .chipf.a{left:-24px}.chipf.b{right:-20px}
+}
+
+/* marquee */
+.marquee{background:var(--moss);color:#d8e7dc;overflow:hidden;padding:18px 0;border-block:1px solid rgba(255,255,255,.08)}
+.marquee .track{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite;font-family:var(--serif);font-size:26px;font-style:italic}
+.marquee span{display:flex;align-items:center;gap:48px;white-space:nowrap}
+.marquee span::after{content:"Ψ";font-style:normal;color:var(--lime);font-size:20px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ajuda */
+.shead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;cursor:pointer;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .3s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(184,224,122,.22),transparent 45%);opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(27,67,50,.35);border-color:#cbd9b8}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+.ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:var(--sand);color:var(--moss);margin-bottom:22px;border:1px solid var(--line)}
+.ic svg{width:24px;height:24px}
+.card h3{font-family:var(--serif);font-size:27px;line-height:1.1;margin-bottom:10px}
+.card p{margin:0;color:var(--mut);font-size:14.5px}
+.card .go{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:13px;font-weight:600;color:var(--moss2)}
+.card .go svg{width:16px;transition:transform .3s var(--ease)}.card:hover .go svg{transform:translateX(4px)}
+.card.feat{grid-row:span 2;background:linear-gradient(160deg,var(--moss),#0e2b1e);color:#e6efe9;border-color:transparent;display:flex;flex-direction:column}
+.card.feat .ic{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:var(--lime)}
+.card.feat h3{font-size:36px;color:#fff}.card.feat p{color:#b3c7bb}.card.feat .go{color:var(--lime);margin-top:auto;padding-top:24px}
+.card.feat .clocks{margin-top:26px;display:grid;gap:10px}
+.clock{display:flex;justify-content:space-between;align-items:center;padding:12px 15px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px;color:#b3c7bb}
+.clock b{font-family:var(--serif);font-weight:400;font-size:26px;color:#fff;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}.card.feat{grid-column:span 2;grid-row:auto}}
+@media(max-width:600px){.bento{grid-template-columns:1fr}.card.feat{grid-column:auto}}
+
+/* sobre */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.about .pic{position:relative}
+.about .pic img{border-radius:999px 999px 28px 28px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;width:100%;filter:saturate(1.05)}
+.about .pic .badge{position:absolute;right:-18px;bottom:28px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:0 25px 50px -25px rgba(0,0,0,.35)}
+.about .pic .badge b{font-family:var(--serif);font-size:30px;font-weight:400;display:block;line-height:1;color:var(--moss)}
+.about .pic .badge span{font-size:12px;color:var(--mut)}
+.roles{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 30px}
+.roles span{font-size:13px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink2)}
+.cred{display:grid;gap:0;border-top:1px solid var(--line)}
+.cred div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cred dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;padding-top:3px}
+.cred dd{margin:0;color:var(--ink2)}
+.quote{margin-top:30px;font-family:var(--serif);font-size:28px;line-height:1.25;font-style:italic;color:var(--moss)}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:44px}.about .pic{max-width:420px}.cred div{grid-template-columns:1fr;gap:4px}}
+
+/* processo */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px;counter-reset:s}
+.step{position:relative;padding:30px;border-radius:var(--r);background:var(--glass);border:1px solid var(--gline);backdrop-filter:blur(8px);overflow:hidden}
+.step::after{content:"";position:absolute;left:30px;right:30px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--lime),transparent);opacity:.6}
+.step .n{font-family:var(--serif);font-size:64px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(184,224,122,.55)}
+.step h3{font-family:var(--serif);font-size:28px;color:#fff;margin:18px 0 10px}
+.step p{margin:0;color:#a9bdb1;font-size:15px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px;justify-content:center}
+.pills span{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#cfe0d5;padding:10px 16px;border-radius:999px;border:1px solid var(--gline);background:rgba(255,255,255,.03)}
+.pills svg{width:16px;color:var(--lime)}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+
+/* quiz */
+.quizwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.quiz{background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px;box-shadow:0 40px 80px -50px rgba(27,67,50,.45);min-height:360px}
+.qprog{display:flex;gap:6px;margin-bottom:26px}
+.qprog i{flex:1;height:4px;border-radius:9px;background:var(--sand2);transition:background .4s}
+.qprog i.on{background:var(--moss)}
+.q{display:none}.q.on{display:block;animation:fade .45s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.q .qn{font-size:12px;color:var(--mut);letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.q p.qt{font-family:var(--serif);font-size:30px;line-height:1.15;margin:10px 0 24px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;font:500 15px var(--sans);color:var(--ink);background:var(--sand);border:1px solid transparent;border-radius:14px;padding:15px 18px;cursor:pointer;transition:.2s;display:flex;justify-content:space-between;align-items:center}
+.opt:hover{border-color:var(--moss);background:#fff}
+.opt::after{content:"→";color:var(--moss2);opacity:0;transition:.2s}.opt:hover::after{opacity:1}
+.qresult{text-align:left}
+.qresult h3{font-family:var(--serif);font-size:34px;line-height:1.1;margin:8px 0 12px}
+.qresult p{color:var(--mut)}
+.qresult .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.note{font-size:12.5px;color:var(--mut);margin-top:18px}
+@media(max-width:900px){.quizwrap{grid-template-columns:1fr;gap:36px}.quiz{padding:24px}}
+
+/* conteúdos */
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feed a{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1;background:#ddd;display:block}
+.feed img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.feed a:hover img{transform:scale(1.05)}
+.feed a::after{content:"Ver no Instagram ↗";position:absolute;left:12px;bottom:12px;font-size:12px;font-weight:600;color:#fff;padding:7px 12px;border-radius:999px;background:rgba(8,22,15,.7);backdrop-filter:blur(8px);opacity:0;transform:translateY(6px);transition:.3s var(--ease)}
+.feed a:hover::after{opacity:1;transform:none}
+@media(max-width:700px){.feed{grid-template-columns:1fr 1fr}}
+
+/* ebook */
+.ebook{display:grid;grid-template-columns:auto 1fr;gap:50px;align-items:center;padding:44px;border-radius:32px;background:linear-gradient(135deg,#0d2219,#123526 60%,#1d4a30);color:#e6efe9;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.ebook::before{content:"";position:absolute;width:500px;height:500px;right:-200px;top:-250px;border-radius:50%;background:radial-gradient(circle,rgba(184,224,122,.25),transparent 65%)}
+.ebook .cover{width:220px;border-radius:16px;overflow:hidden;box-shadow:0 40px 70px -25px rgba(0,0,0,.7);transform:rotate(-3deg);border:1px solid rgba(255,255,255,.12)}
+.ebook .cover img{aspect-ratio:9/14;object-fit:cover;object-position:50% 30%;width:100%}
+.ebook h3{font-family:var(--serif);font-size:clamp(34px,4vw,48px);line-height:1.05;color:#fff;margin:12px 0}
+.ebook p{color:#b3c7bb;max-width:520px}
+.ebook .eyebrow{color:var(--lime)}
+.ebook .price{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.ebook .price b{font-family:var(--serif);font-weight:400;font-size:38px;color:#fff}
+.ebook .price small{display:block;font-size:12px;color:#93a99c}
+@media(max-width:800px){.ebook{grid-template-columns:1fr;padding:30px;gap:30px}.ebook .cover{width:170px}}
+
+/* faq */
+.faqwrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.fitem{border-bottom:1px solid var(--line)}
+.fitem summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--serif);font-size:25px;line-height:1.2}
+.fitem summary::-webkit-details-marker{display:none}
+.fitem summary .pm{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.3s var(--ease);font-family:var(--sans);font-size:18px;color:var(--moss)}
+.fitem[open] summary .pm{transform:rotate(45deg);background:var(--moss);color:#fff;border-color:var(--moss)}
+.fitem p{margin:0;padding:0 50px 24px 0;color:var(--mut)}
+@media(max-width:900px){.faqwrap{grid-template-columns:1fr;gap:20px}.fitem summary{font-size:21px}}
+
+/* final */
+.final{text-align:center;overflow:hidden}
+.final .h2{font-size:clamp(42px,6vw,80px);max-width:900px;margin:18px auto 20px}
+.final .lead{margin:0 auto}
+.final .cta{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+
+footer{background:#050e0a;color:#8fa497;font-size:13.5px;padding:60px 0 70px}
+footer .top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.07)}
+footer h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#cfe0d5;margin:0 0 14px;font-weight:600}
+footer a{color:#cfe0d5;text-decoration:none;display:block;margin:6px 0}footer a:hover{color:var(--lime)}
+footer .crisis{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);font-size:12.5px;line-height:1.55}
+footer .crisis b{color:#fff}
+footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px;flex-wrap:wrap;font-size:12px}
+@media(max-width:800px){footer .top{grid-template-columns:1fr}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(5,14,10,.55);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:12px;bottom:12px;right:12px;width:460px;max-width:calc(100vw - 24px);background:var(--sand);z-index:61;border-radius:26px;box-shadow:0 30px 90px rgba(0,0,0,.4);transform:translateX(calc(100% + 30px));transition:transform .45s var(--ease);display:flex;flex-direction:column;overflow:hidden}
+.drawer.on{transform:none}
+.dh{position:relative;background:var(--forest);color:#fff;padding:26px 26px 24px;overflow:hidden}
+.dh::before{content:"";position:absolute;width:300px;height:300px;right:-100px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(184,224,122,.35),transparent 65%)}
+.dh h3{font-family:var(--serif);font-size:34px;position:relative}
+.dh p{margin:4px 0 0;color:#a9bdb1;font-size:14px;position:relative}
+.closeX{position:absolute;right:18px;top:18px;z-index:2;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid var(--gline);color:#fff;font-size:20px;cursor:pointer}
+.db{padding:24px 26px;overflow-y:auto;flex:1}
+.fld{margin-bottom:22px}
+.fld>label{font-size:12px;font-weight:600;color:var(--moss);display:block;margin-bottom:10px;text-transform:uppercase;letter-spacing:.1em}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:500 13.5px var(--sans);border:1px solid #d6ccb8;background:#fff;border-radius:999px;padding:9px 14px;cursor:pointer;transition:.2s;color:var(--ink)}
+.chip:hover{border-color:var(--moss)}
+.chip.on{background:var(--moss);color:#fff;border-color:var(--moss)}
+.fld input{width:100%;padding:14px 16px;border:1px solid #d6ccb8;border-radius:14px;font:inherit;background:#fff;outline:none;transition:.2s}
+.fld input:focus{border-color:var(--moss);box-shadow:0 0 0 4px rgba(27,67,50,.1)}
+.tz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px}
+.tz .row{display:flex;justify-content:space-between;align-items:center;padding:4px 0}
+.tz b{font-variant-numeric:tabular-nums}
+.tz small{display:block;color:var(--mut);font-size:12px;margin-top:8px}
+.df{padding:18px 26px 22px;border-top:1px solid var(--line);background:var(--sand)}
+.df .btn{width:100%;justify-content:center;--bg:#25D366}
+.df small{display:block;font-size:11.5px;color:var(--mut);margin-top:10px;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;background:var(--forest);color:#e6efe9;padding:14px 18px;border-radius:14px;font-size:13.5px;z-index:80;max-width:min(520px,92vw);transition:.35s var(--ease);border:1px solid var(--gline);white-space:pre-line}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.proto{position:fixed;left:16px;bottom:16px;z-index:30;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#cfe0d5;background:rgba(8,22,15,.75);backdrop-filter:blur(10px);border:1px solid var(--gline);padding:7px 12px;border-radius:999px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="proto">Protótipo · prévia</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="bar">
+    <a class="brand" href="#top"><span class="psi">Ψ</span><span><b>Wagner Silva</b><small>Psicólogo · CRP 05/50640</small></span></a>
+    <nav class="links">
+      <a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#autoavaliacao">Autoavaliação</a><a href="#conteudos">Conteúdos</a><a href="#faq">Dúvidas</a>
+    </nav>
+    <button class="btn" onclick="openD()">Agendar sessão <span class="arr">→</span></button>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('mmenu').classList.toggle('on')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mmenu" id="mmenu" onclick="if(event.target.tagName==='A')this.classList.remove('on')">
+    <a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#autoavaliacao">Autoavaliação</a><a href="#conteudos">Conteúdos</a><a href="#faq">Dúvidas</a>
+    <button class="btn" onclick="openD()">Agendar sessão →</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero dark" id="top">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="gridbg"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Terapia online · Brasil &amp; Austrália</span>
+      <h1 class="rv d1">Cuidar da mente é <em>investir</em> na sua vida.</h1>
+      <p class="lead rv d2">Apoio psicológico acolhedor, ético e baseado em evidências (TCC) para quem busca equilíbrio emocional, qualidade de vida e propósito — inclusive em um novo começo do outro lado do mundo.</p>
+      <div class="cta rv d3">
+        <button class="btn" onclick="openD()">Agendar primeira conversa <span class="arr">→</span></button>
+        <a class="btn ghost" href="#ajuda">Como posso ajudar</a>
+      </div>
+      <div class="stats rv d3">
+        <div><b>+10</b>anos de clínica</div>
+        <div><b>100%</b>online e sigiloso</div>
+        <div><b>TCC</b>baseada em evidências</div>
+      </div>
+    </div>
+    <div class="photo rv d2">
+      <div class="ring"></div>
+      <div class="frame"><img src="assets/wagner.jpg" alt="Foto de Wagner de Souza Silva, psicólogo clínico"/></div>
+      <div class="chipf a"><span class="dot"></span><span><b>Agenda aberta</b><small>Sessões online</small></span></div>
+      <div class="chipf b"><span><b id="h-br">--:--</b> <span style="color:#93a99c">BR</span> &nbsp;·&nbsp; <b id="h-au">--:--</b> <span style="color:#93a99c">AU</span><small>Brasília · Sydney, agora</small></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Ansiedade</span><span>Depressão</span><span>Relacionamentos</span><span>Autoestima</span><span>Vida na Austrália</span><span>Propósito</span><span>Ataques de pânico</span><span>Autoconhecimento</span>
+  <span>Ansiedade</span><span>Depressão</span><span>Relacionamentos</span><span>Autoestima</span><span>Vida na Austrália</span><span>Propósito</span><span>Ataques de pânico</span><span>Autoconhecimento</span>
+</div></div>
+
+<!-- AJUDA -->
+<section id="ajuda"><div class="wrap">
+  <div class="shead">
+    <div><span class="eyebrow rv">Como posso te ajudar</span><h2 class="h2 rv d1">O que mais pesa <em>hoje</em>?</h2></div>
+    <p class="lead rv d2" style="max-width:420px">Escolha um tema e sua sessão já chega encaminhada para ele. Sem formulário longo, sem cadastro.</p>
+  </div>
+  <div class="bento">
+    <div class="card feat rv" data-tema="Adaptação na Austrália">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></div>
+      <h3>Brasileiros vivendo na Austrália</h3>
+      <p>Saudade, choque cultural, solidão, recomeço profissional. Terapia em português, no seu fuso, com quem entende a experiência de morar longe.</p>
+      <div class="clocks">
+        <div class="clock"><span>Brasília</span><b id="c-br">--:--</b></div>
+        <div class="clock"><span>Sydney · Melbourne</span><b id="c-syd">--:--</b></div>
+        <div class="clock"><span>Perth</span><b id="c-per">--:--</b></div>
+      </div>
+      <span class="go">Agendar no meu fuso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <div class="card rv d1" data-tema="Ansiedade e estresse">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12c2.5-4 5-4 7.5 0s5 4 7.5 0 3.5-3 5-1"/><path d="M2 17c2.5-4 5-4 7.5 0s5 4 7.5 0 3.5-3 5-1" opacity=".5"/></svg></div>
+      <h3>Ansiedade e estresse</h3><p>Preocupação excessiva, crises de pânico, mente que não desliga. Recupere a calma e o controle.</p>
+      <span class="go">Agendar com este tema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <div class="card rv d2" data-tema="Tristeza e depressão">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 15a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 8a4 4 0 0 1-1 7.9H7z"/><path d="M9 19l-1 2M13 19l-1 2M17 19l-1 2"/></svg></div>
+      <h3>Tristeza e depressão</h3><p>Desânimo, falta de energia e de sentido. Reencontre vontade de viver o presente.</p>
+      <span class="go">Agendar com este tema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <div class="card rv" data-tema="Relacionamentos">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.6"/><path d="M2.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5M14 14.6c.8-.4 1.6-.6 2.5-.6 2.2 0 4 1.5 4.8 4.4"/></svg></div>
+      <h3>Relacionamentos</h3><p>Comunicação, limites e vínculos mais saudáveis — na família, no amor, no trabalho.</p>
+      <span class="go">Agendar com este tema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <div class="card rv d1" data-tema="Autoestima e insegurança">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21V11M12 11c0-4 3-7 8-7 0 5-3 7-8 7zM12 14c0-3-2.4-5.5-7-5.5 0 4 2.4 5.5 7 5.5z"/></svg></div>
+      <h3>Autoestima e insegurança</h3><p>Autoconfiança e uma relação mais gentil com quem você é.</p>
+      <span class="go">Agendar com este tema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <div class="card rv d2" data-tema="Propósito e decisões">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
+      <h3>Propósito e decisões</h3><p>Conflitos internos, encruzilhadas, falta de direção. Clareza para decidir e seguir.</p>
+      <span class="go">Agendar com este tema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </div>
+</div></section>
+
+<!-- SOBRE -->
+<section id="sobre" style="padding-top:20px"><div class="wrap about">
+  <div class="pic rv">
+    <img src="assets/wagner.jpg" alt="Wagner de Souza Silva"/>
+    <div class="badge"><b>CRP 05/50640</b><span>Conselho Regional de Psicologia</span></div>
+  </div>
+  <div>
+    <span class="eyebrow rv">Quem vai te acompanhar</span>
+    <h2 class="h2 rv d1">Wagner de <em>Souza Silva</em></h2>
+    <p class="lead rv d2">Há mais de 10 anos ajudo pessoas a superarem desafios emocionais e construírem uma vida mais leve, saudável e significativa — com acolhimento, empatia e técnicas que têm respaldo científico.</p>
+    <div class="roles rv d2"><span>Psicólogo clínico</span><span>Palestrante</span><span>Professor</span><span>Autor</span></div>
+    <dl class="cred rv d3">
+      <div><dt>Formação</dt><dd>Graduação em Psicologia</dd></div>
+      <div><dt>Especialização</dt><dd>Neuropsicologia e Reabilitação</dd></div>
+      <div><dt>Abordagem</dt><dd>Formação contínua em Terapia Cognitivo-Comportamental (TCC)</dd></div>
+      <div><dt>Experiência</dt><dd>+10 anos de atuação clínica, com avaliações psicológicas e psicoterapia baseada em evidências</dd></div>
+    </dl>
+    <p class="quote rv">“Você não precisa enfrentar tudo sozinho. Estou aqui para caminhar com você.”</p>
+  </div>
+</div></section>
+
+<!-- PROCESSO -->
+<section id="terapia" class="dark" style="overflow:hidden">
+  <div class="aurora" style="opacity:.6"><i></i><i></i></div>
+  <div class="wrap" style="position:relative">
+    <div class="shead">
+      <div><span class="eyebrow rv">Como funciona</span><h2 class="h2 rv d1">Terapia, <em>sem jargões</em>.</h2></div>
+      <p class="lead rv d2" style="max-width:420px">Um espaço seguro para você se entender, se fortalecer e criar novas possibilidades.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>Primeira conversa</h3><p>Um encontro acolhedor para entender sua história, o que te traz à terapia e o que você espera. Sem julgamentos.</p></div>
+      <div class="step rv d1"><div class="n">02</div><h3>Um plano para você</h3><p>Com a TCC, trabalhamos pensamentos, emoções e hábitos com ferramentas práticas, ajustadas à sua realidade.</p></div>
+      <div class="step rv d2"><div class="n">03</div><h3>Evolução no seu ritmo</h3><p>Sessões online regulares, com acompanhamento e ajustes. Você sai de cada encontro com algo concreto.</p></div>
+    </div>
+    <div class="pills rv">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Sigilo garantido (Código de Ética do CFP)</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Por vídeo, de onde você estiver</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horários no fuso do Brasil ou da Austrália</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>Atendimento em português</span>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="autoavaliacao"><div class="wrap quizwrap">
+  <div>
+    <span class="eyebrow rv">Autoavaliação · 1 minuto</span>
+    <h2 class="h2 rv d1">Será que é hora de <em>buscar terapia</em>?</h2>
+    <p class="lead rv d2">Quatro perguntas rápidas para você se observar. Nada é salvo nem enviado — fica só entre você e a tela.</p>
+    <p class="note rv d3">Esta autoavaliação não é diagnóstico. Ela só ajuda a perceber como você está.</p>
+  </div>
+  <div class="quiz rv d1" id="quiz">
+    <div class="qprog" id="qprog"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="q on" data-q="0"><div class="qn">Pergunta 1 de 4</div><p class="qt">Nas últimas semanas, a ansiedade ou a preocupação têm atrapalhado seu sono ou seu dia?</p><div class="opts"><button class="opt" onclick="qnext(2)">Com frequência</button><button class="opt" onclick="qnext(1)">Às vezes</button><button class="opt" onclick="qnext(0)">Quase nunca</button></div></div>
+    <div class="q" data-q="1"><div class="qn">Pergunta 2 de 4</div><p class="qt">Você tem se sentido desanimado(a), sem energia ou sem vontade de fazer coisas que gostava?</p><div class="opts"><button class="opt" onclick="qnext(2)">Muito</button><button class="opt" onclick="qnext(1)">Um pouco</button><button class="opt" onclick="qnext(0)">Não</button></div></div>
+    <div class="q" data-q="2"><div class="qn">Pergunta 3 de 4</div><p class="qt">Sente que tem com quem conversar abertamente sobre o que te incomoda?</p><div class="opts"><button class="opt" onclick="qnext(0)">Sim, tenho</button><button class="opt" onclick="qnext(1)">Mais ou menos</button><button class="opt" onclick="qnext(2)">Não, me sinto sozinho(a)</button></div></div>
+    <div class="q" data-q="3"><div class="qn">Pergunta 4 de 4</div><p class="qt">Mudanças recentes (trabalho, país, relações) têm te sobrecarregado?</p><div class="opts"><button class="opt" onclick="qnext(2)">Bastante</button><button class="opt" onclick="qnext(1)">Um pouco</button><button class="opt" onclick="qnext(0)">Não</button></div></div>
+    <div class="q qresult" data-q="4"><div class="qn">Seu resultado</div><h3 id="qh"></h3><p id="qp"></p>
+      <div class="row"><button class="btn dark-btn" onclick="openD()">Conversar com o Wagner <span class="arr">→</span></button><button class="btn ghost light" onclick="qreset()">Refazer</button></div></div>
+  </div>
+</div></section>
+
+<!-- CONTEÚDOS -->
+<section id="conteudos" style="padding-top:30px"><div class="wrap">
+  <div class="shead">
+    <div><span class="eyebrow rv">Conteúdos</span><h2 class="h2 rv d1">Psicologia que <em>cabe no seu dia</em>.</h2></div>
+    <a class="btn ghost light rv d2" href="https://www.instagram.com/psicologowagnersilva/" target="_blank" rel="noopener">@psicologowagnersilva ↗</a>
+  </div>
+  <div class="feed">
+    <a class="rv" href="https://www.instagram.com/psicologowagnersilva/p/Da048gVmXo7/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-panico.jpg" alt="Post: O que você precisa saber sobre o ataque de pânico"/></a>
+    <a class="rv d1" href="https://www.instagram.com/psicologowagnersilva/p/DbcWuX6AnXt/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-depressao.jpg" alt="Post: A depressão"/></a>
+    <a class="rv d2" href="https://www.instagram.com/psicologowagnersilva/p/DbBdCrekeV4/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-amizade.jpg" alt="Post: A ciência da amizade"/></a>
+    <a class="rv" href="https://www.instagram.com/psicologowagnersilva/p/Da376NRAA84/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-balde.jpg" alt="Post: A ciência por trás do balde de água fria"/></a>
+    <a class="rv d1" href="https://www.instagram.com/psicologowagnersilva/p/DayjjV2AAnr/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-borderline.jpg" alt="Post: Transtorno de personalidade borderline"/></a>
+    <a class="rv d2" href="https://www.instagram.com/psicologowagnersilva/p/DcATMK_ANL0/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-timidez.jpg" alt="Post: Timidez e introversão"/></a>
+  </div>
+
+  <div class="ebook rv" style="margin-top:70px">
+    <div class="cover"><img loading="lazy" src="assets/ebook.jpg" alt="Capa do e-book Do Culpado ao Capacitado"/></div>
+    <div style="position:relative">
+      <span class="eyebrow">E-book do Wagner</span>
+      <h3>Do Culpado ao Capacitado</h3>
+      <p>Um guia prático e acolhedor para líderes de ministérios de crianças e adolescentes: compreender e apoiar, identificar padrões, dialogar com os pais e usar ferramentas práticas, com base na psicologia.</p>
+      <div class="price">
+        <div><small>Por apenas</small><b>R$ 29,90</b></div>
+        <a class="btn" href="https://go.hotmart.com/S104961315F" target="_blank" rel="noopener">Quero o e-book <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:30px"><div class="wrap faqwrap">
+  <div><span class="eyebrow rv">Dúvidas frequentes</span><h2 class="h2 rv d1">Antes de <em>começar</em>.</h2><p class="lead rv d2">Ficou alguma dúvida? Mande uma mensagem. Respondo pessoalmente.</p></div>
+  <div class="rv d1">
+    <details class="fitem"><summary>A terapia online funciona de verdade? <span class="pm">+</span></summary><p>Sim. Estudos mostram que a psicoterapia online tem eficácia comparável à presencial para a maioria das demandas. Você só precisa de um lugar reservado e de uma boa conexão.</p></details>
+    <details class="fitem"><summary>Atende brasileiros que moram na Austrália? <span class="pm">+</span></summary><p>Sim, é um dos focos do meu trabalho. As sessões são marcadas no seu fuso (Sydney, Melbourne, Brisbane, Perth…), em português, num horário confortável para você.</p></details>
+    <details class="fitem"><summary>Minhas conversas são sigilosas? <span class="pm">+</span></summary><p>Totalmente. O sigilo é um princípio do Código de Ética Profissional do Psicólogo (CFP), e seus dados são tratados conforme a LGPD.</p></details>
+    <details class="fitem"><summary>Quanto tempo dura o tratamento? <span class="pm">+</span></summary><p>Depende de cada pessoa e de cada objetivo. A TCC costuma ser focada e prática; na primeira conversa alinhamos expectativas e frequência.</p></details>
+    <details class="fitem"><summary>Como funcionam valores e pagamento? <span class="pm">+</span></summary><p>Valores, duração das sessões e formas de pagamento (no Brasil ou no exterior) são informados no primeiro contato pelo WhatsApp.</p></details>
+  </div>
+</div></section>
+
+<!-- FINAL -->
+<section class="final dark">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="wrap" style="position:relative">
+    <span class="eyebrow rv">O primeiro passo é o mais importante</span>
+    <h2 class="h2 rv d1">Terapia é um espaço seguro para você <em>se entender</em>.</h2>
+    <p class="lead rv d2">Uma primeira conversa, sem compromisso, no seu horário.</p>
+    <div class="cta rv d3"><button class="btn" onclick="openD()">Agendar minha primeira sessão <span class="arr">→</span></button></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div class="top">
+    <div>
+      <a class="brand" href="#top" style="color:#fff"><span class="psi">Ψ</span><span><b>Wagner de Souza Silva</b><small>Psicólogo Clínico · CRP 05/50640</small></span></a>
+      <div class="crisis"><b>Em crise ou risco imediato?</b> Este site não substitui atendimento de urgência. No Brasil, ligue para o <b>CVV 188</b> (24h) ou SAMU 192. Na Austrália, <b>Lifeline 13 11 14</b> ou emergência 000.</div>
+    </div>
+    <div><h4>Navegar</h4><a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#faq">Dúvidas</a></div>
+    <div><h4>Contato</h4><a href="#" onclick="openD();return false">Agendar pelo WhatsApp</a><a href="https://www.instagram.com/psicologowagnersilva/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@psicologowagnersilva" target="_blank" rel="noopener">Threads</a></div>
+  </div>
+  <div class="bot"><span>© 2026 Wagner de Souza Silva · Conteúdo em conformidade com o Código de Ética do CFP e a LGPD.</span><span>Psicologia baseada em evidências</span></div>
+</div></footer>
+
+<!-- Drawer de agendamento -->
+<div class="scrim" id="scrim" onclick="closeD()"></div>
+<aside class="drawer" id="drawer" aria-label="Agendar sessão">
+  <div class="dh"><button class="closeX" onclick="closeD()" aria-label="Fechar">×</button><h3>Agendar sessão</h3><p>Leva 30 segundos. Em seguida confirmamos pelo WhatsApp.</p></div>
+  <div class="db">
+    <div class="fld"><label>Com o que você quer cuidar?</label><div class="chips" id="temas">
+      <button class="chip" data-v="Ansiedade e estresse">Ansiedade</button><button class="chip" data-v="Tristeza e depressão">Depressão</button>
+      <button class="chip" data-v="Relacionamentos">Relacionamentos</button><button class="chip" data-v="Autoestima e insegurança">Autoestima</button>
+      <button class="chip" data-v="Adaptação na Austrália">Vida na Austrália</button><button class="chip" data-v="Propósito e decisões">Propósito</button><button class="chip" data-v="Ainda não sei">Ainda não sei</button></div></div>
+    <div class="fld"><label>Onde você está?</label><div class="chips" id="loc">
+      <button class="chip on" data-tz="America/Sao_Paulo" data-v="Brasil">Brasil</button>
+      <button class="chip" data-tz="Australia/Sydney" data-v="Austrália · Sydney/Melbourne">Sydney · Melbourne</button>
+      <button class="chip" data-tz="Australia/Brisbane" data-v="Austrália · Brisbane">Brisbane</button>
+      <button class="chip" data-tz="Australia/Perth" data-v="Austrália · Perth">Perth</button></div></div>
+    <div class="fld"><label>Turno de preferência (no seu horário)</label><div class="chips" id="turno">
+      <button class="chip" data-v="manhã" data-h="9">Manhã</button><button class="chip on" data-v="tarde" data-h="14">Tarde</button><button class="chip" data-v="noite" data-h="19">Noite</button></div></div>
+    <div class="fld"><div class="tz" id="tzbox"></div></div>
+    <div class="fld"><label for="nome">Seu nome</label><input id="nome" placeholder="Como posso te chamar?" autocomplete="given-name"/></div>
+  </div>
+  <div class="df">
+    <button class="btn" onclick="enviarWA()">Continuar no WhatsApp <span class="arr">→</span></button>
+    <small>Seus dados são usados só para este contato (LGPD). Nada fica salvo no site.</small>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== CONFIG — trocar para o cliente ===== */
+const CFG={
+  whatsapp:"",   // número real do Wagner: DDI+DDD+número, só dígitos (ex.: 5521999999999)
+  nexusUrl:""    // se houver autoagendamento (The Nexus Systems), URL aqui
+};
+
+/* nav sólida ao rolar */
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+
+/* revelar ao rolar */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* brilho que segue o mouse nos cards */
+document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+  c.addEventListener('click',()=>agendarTema(c.dataset.tema));
+});
+
+/* relógios ao vivo (fusos reais, com horário de verão) */
+const fmt=tz=>new Intl.DateTimeFormat('pt-BR',{timeZone:tz,hour:'2-digit',minute:'2-digit'}).format(new Date());
+function tick(){
+  const set=(id,tz)=>{const el=document.getElementById(id);if(el)el.textContent=fmt(tz)};
+  set('h-br','America/Sao_Paulo');set('h-au','Australia/Sydney');
+  set('c-br','America/Sao_Paulo');set('c-syd','Australia/Sydney');set('c-per','Australia/Perth');
+}
+tick();setInterval(tick,15000);
+
+/* diferença de fuso em horas (tz - Brasília) */
+function offsetH(tz){
+  const d=new Date();
+  const p=t=>{const o={};new Intl.DateTimeFormat('en-US',{timeZone:t,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(d).forEach(x=>o[x.type]=x.value);return Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute)};
+  return Math.round((p(tz)-p('America/Sao_Paulo'))/36e5);
+}
+
+/* drawer */
+const sel={tema:"",loc:"Brasil",tz:"America/Sao_Paulo",turno:"tarde",h:14};
+function openD(){document.getElementById('mmenu').classList.remove('on');document.getElementById('drawer').classList.add('on');document.getElementById('scrim').classList.add('on');renderTZ();}
+function closeD(){document.getElementById('drawer').classList.remove('on');document.getElementById('scrim').classList.remove('on');}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+function agendarTema(t){sel.tema=t;document.querySelectorAll('#temas .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===t));
+  if(t==='Adaptação na Austrália'&&sel.tz==='America/Sao_Paulo'){document.querySelector('#loc [data-tz="Australia/Sydney"]').click()}
+  openD();}
+function wire(id,fn){document.querySelectorAll('#'+id+' .chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('#'+id+' .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');fn(c);renderTZ();});}
+wire('temas',c=>sel.tema=c.dataset.v);
+wire('loc',c=>{sel.loc=c.dataset.v;sel.tz=c.dataset.tz});
+wire('turno',c=>{sel.turno=c.dataset.v;sel.h=+c.dataset.h});
+const hh=h=>String(((h%24)+24)%24).padStart(2,'0')+':00';
+function renderTZ(){
+  const box=document.getElementById('tzbox');
+  if(sel.tz==='America/Sao_Paulo'){
+    box.innerHTML=`<div class="row"><span>Agora em Brasília</span><b>${fmt(sel.tz)}</b></div><div class="row"><span>Sugestão para ${sel.turno}</span><b>~${hh(sel.h)}</b></div><small>Horário final combinado pelo WhatsApp.</small>`;
+  }else{
+    const d=offsetH(sel.tz);
+    box.innerHTML=`<div class="row"><span>Agora aí (${sel.loc.split('· ')[1]})</span><b>${fmt(sel.tz)}</b></div><div class="row"><span>Agora em Brasília</span><b>${fmt('America/Sao_Paulo')}</b></div><div class="row" style="margin-top:6px;padding-top:10px;border-top:1px solid var(--line)"><span>${sel.turno[0].toUpperCase()+sel.turno.slice(1)} aí, ~${hh(sel.h)}</span><b>= ${hh(sel.h-d)} em Brasília</b></div><small>Diferença atual: ${d>0?'+':''}${d}h. Já considera o horário de verão.</small>`;
+  }
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),6000);}
+function enviarWA(){
+  const nome=document.getElementById('nome').value.trim();
+  const d=offsetH(sel.tz);
+  const linhas=["Olá, Wagner! Gostaria de agendar uma sessão.",nome&&("Nome: "+nome),sel.tema&&("Tema: "+sel.tema),"Onde estou: "+sel.loc,
+    "Turno: "+sel.turno+(sel.tz!=='America/Sao_Paulo'?` (~${hh(sel.h)} aqui = ${hh(sel.h-d)} em Brasília)`:"")].filter(Boolean);
+  if(CFG.nexusUrl){const q=new URLSearchParams({specialty:sel.tema,modality:"online",turno:sel.turno,tz:sel.tz,source:"site"});open(CFG.nexusUrl+"?"+q,"_blank");return;}
+  if(!CFG.whatsapp){toast("Prévia: aqui abriria o WhatsApp do Wagner com a mensagem:\n\n"+linhas.join("\n"));return;}
+  open("https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent(linhas.join("\n")),"_blank");
+}
+
+/* quiz */
+let qi=0,qs=0;
+function show(i){document.querySelectorAll('.q').forEach(q=>q.classList.toggle('on',+q.dataset.q===i));document.querySelectorAll('#qprog i').forEach((b,k)=>b.classList.toggle('on',k<=i));}
+function qnext(v){qs+=v;qi++;show(qi);
+  if(qi===4){const h=document.getElementById('qh'),p=document.getElementById('qp');
+    if(qs>=5){h.textContent="Pode ser um bom momento para conversar.";p.textContent="Vários sinais apareceram. Buscar ajuda não é fraqueza, é cuidado. Que tal uma primeira conversa, sem compromisso?";}
+    else if(qs>=2){h.textContent="Vale abrir um espaço para você.";p.textContent="Alguns pontos merecem atenção. A terapia pode te ajudar a se entender melhor e a prevenir sobrecargas.";}
+    else{h.textContent="Que bom que você está bem.";p.textContent="A terapia também é espaço de autoconhecimento e crescimento. A porta fica aberta quando quiser.";}}}
+function qreset(){qi=0;qs=0;show(0);}
+</script>
+</body>
+</html>
