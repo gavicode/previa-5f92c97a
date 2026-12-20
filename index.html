@@ -285,6 +285,51 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
 @media(max-width:600px){.proto .long{display:none}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* área "Palestras e conteúdos" */
+.nav .links a.mais{color:var(--lime);border:1px solid rgba(184,224,122,.45)}
+.nav .links a.mais:hover{background:rgba(184,224,122,.12);color:#fff}
+.nav .links a.atual{background:rgba(255,255,255,.1);color:#fff}
+.mmenu a.mais{color:var(--lime)}
+.alem{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:48px;border-radius:32px;background:linear-gradient(135deg,#0d2219,#123526 60%,#1d4a30);color:#e6efe9;position:relative;overflow:hidden}
+.alem::before{content:"";position:absolute;width:520px;height:520px;left:-220px;bottom:-300px;border-radius:50%;background:radial-gradient(circle,rgba(184,224,122,.2),transparent 65%)}
+.alem>*{position:relative}
+.alem .h2{color:#fff}.alem .h2 em{color:var(--lime)}
+.alem .lead{color:#b3c7bb}
+.alem ul{list-style:none;margin:22px 0 28px;padding:0;border-top:1px solid var(--gline)}
+.alem li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--gline);font-size:15px;color:#cfe0d5}
+.alem li b{font-family:var(--serif);font-weight:400;font-size:22px;color:#fff;line-height:1.1}
+.colagem{position:relative;height:380px}
+.colagem img{position:absolute;border-radius:16px;box-shadow:0 30px 60px -25px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.14);object-fit:cover}
+.colagem .c1{width:46%;aspect-ratio:9/14;left:4%;top:4%;transform:rotate(-5deg);z-index:2;object-position:50% 30%}
+.colagem .c2{width:40%;aspect-ratio:1;right:4%;top:0;transform:rotate(4deg)}
+.colagem .c3{width:36%;aspect-ratio:1;right:14%;bottom:2%;transform:rotate(-3deg);z-index:3}
+.colagem .tag{position:absolute;left:40%;bottom:6%;z-index:4;display:flex;align-items:center;gap:10px;padding:11px 15px;border-radius:16px;background:rgba(10,30,21,.75);backdrop-filter:blur(14px);border:1px solid var(--gline);font-size:13px}
+.colagem .tag small{display:block;color:#93a99c;font-size:11px}
+@media(max-width:900px){.alem{grid-template-columns:1fr;padding:30px}.colagem{height:300px}.alem li{grid-template-columns:1fr;gap:2px}}
+.publico{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 40px}
+.publico span{font-size:14px;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink2)}
+.tlist{border-top:1px solid var(--line)}
+.tl{display:grid;grid-template-columns:1fr 1.1fr auto;gap:18px 36px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.tl h3{font-family:var(--serif);font-size:30px;line-height:1.1}
+.tl .m{display:block;font-size:13px;color:var(--moss2);font-weight:600;margin-top:6px}
+.tl p{margin:0;color:var(--mut)}
+.tl button{font:600 14px var(--sans);background:transparent;border:1px solid #cfc5b0;color:var(--moss);border-radius:999px;padding:12px 18px;cursor:pointer;white-space:nowrap;transition:.2s}
+.tl button:hover{background:var(--moss);color:#fff;border-color:var(--moss)}
+@media(max-width:900px){.tl{grid-template-columns:1fr}.tl button{justify-self:start}}
+.exemplo{font-size:13px;color:var(--mut);margin:-30px 0 26px}
+.formatos{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.formatos div{padding:24px 22px 0 0}
+.formatos div+div{padding-left:22px;border-left:1px solid var(--line)}
+.formatos b{display:block;font-family:var(--serif);font-weight:400;font-size:28px;color:var(--moss);line-height:1.1}
+.formatos small{display:block;font-size:13px;font-weight:600;color:var(--moss2);margin:4px 0 8px}
+.formatos p{margin:0;font-size:14.5px;color:var(--mut)}
+@media(max-width:900px){.formatos{grid-template-columns:1fr 1fr}.formatos div:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:520px){.formatos{grid-template-columns:1fr}.formatos div+div{border-left:0;padding-left:0}}
+.etica{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.etica h3{font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--moss)}
+.etica ul{margin:0;padding-left:18px;color:var(--ink2)}.etica li{margin-bottom:8px}
+@media(max-width:900px){.etica{grid-template-columns:1fr;gap:16px}}
 </style>
 </head>
 <body>
@@ -295,7 +340,7 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
   <div class="bar">
     <a class="brand" href="#top"><span class="psi">Ψ</span><span><b>Wagner Silva</b><small>Psicólogo · CRP 05/50640</small></span></a>
     <nav class="links">
-      <a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#autoavaliacao">Autoavaliação</a><a href="#conteudos">Conteúdos</a><a href="#faq">Dúvidas</a>
+      <a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#autoavaliacao">Autoavaliação</a><a class="mais" href="trabalhos.html">Palestras e conteúdos</a><a href="#faq">Dúvidas</a>
     </nav>
     <button class="btn" onclick="openD()">Agendar sessão <span class="arr">→</span></button>
     <button class="burger" aria-label="Menu" onclick="document.getElementById('mmenu').classList.toggle('on')">
@@ -303,7 +348,7 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
     </button>
   </div>
   <div class="mmenu" id="mmenu" onclick="if(event.target.tagName==='A')this.classList.remove('on')">
-    <a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#autoavaliacao">Autoavaliação</a><a href="#conteudos">Conteúdos</a><a href="#faq">Dúvidas</a>
+    <a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#autoavaliacao">Autoavaliação</a><a class="mais" href="trabalhos.html">Palestras e conteúdos</a><a href="#faq">Dúvidas</a>
     <button class="btn" onclick="openD()">Agendar sessão →</button>
   </div>
 </header>
@@ -444,31 +489,25 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
   </div>
 </div></section>
 
-<!-- CONTEÚDOS -->
-<section id="conteudos" style="padding-top:30px"><div class="wrap">
-  <div class="shead">
-    <div><span class="eyebrow rv">Conteúdos</span><h2 class="h2 rv d1">Psicologia que <em>cabe no seu dia</em>.</h2></div>
-    <a class="btn ghost light rv d2" href="https://www.instagram.com/psicologowagnersilva/" target="_blank" rel="noopener">@psicologowagnersilva ↗</a>
-  </div>
-  <div class="feed">
-    <a class="rv" href="https://www.instagram.com/psicologowagnersilva/p/Da048gVmXo7/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-panico.jpg" alt="Post: O que você precisa saber sobre o ataque de pânico"/></a>
-    <a class="rv d1" href="https://www.instagram.com/psicologowagnersilva/p/DbcWuX6AnXt/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-depressao.jpg" alt="Post: A depressão"/></a>
-    <a class="rv d2" href="https://www.instagram.com/psicologowagnersilva/p/DbBdCrekeV4/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-amizade.jpg" alt="Post: A ciência da amizade"/></a>
-    <a class="rv" href="https://www.instagram.com/psicologowagnersilva/p/Da376NRAA84/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-balde.jpg" alt="Post: A ciência por trás do balde de água fria"/></a>
-    <a class="rv d1" href="https://www.instagram.com/psicologowagnersilva/p/DayjjV2AAnr/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-borderline.jpg" alt="Post: Transtorno de personalidade borderline"/></a>
-    <a class="rv d2" href="https://www.instagram.com/psicologowagnersilva/p/DcATMK_ANL0/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-timidez.jpg" alt="Post: Timidez e introversão"/></a>
-  </div>
-
-  <div class="ebook rv" style="margin-top:70px">
-    <div class="cover"><img loading="lazy" src="assets/ebook.jpg" alt="Capa do e-book Do Culpado ao Capacitado"/></div>
-    <div style="position:relative">
-      <span class="eyebrow">E-book do Wagner</span>
-      <h3>Do Culpado ao Capacitado</h3>
-      <p>Um guia acolhedor para líderes de ministérios de crianças e adolescentes. Ensina a compreender e apoiar, identificar padrões de comportamento, dialogar com os pais e aplicar ferramentas práticas, com base na psicologia.</p>
-      <div class="price">
-        <div><small>Por apenas</small><b>R$ 29,90</b></div>
-        <a class="btn" href="https://go.hotmart.com/S104961315F" target="_blank" rel="noopener">Quero o e-book <span class="arr">→</span></a>
-      </div>
+<!-- ALÉM DO CONSULTÓRIO: leva para a área de palestras, e-books e conteúdos -->
+<section id="alem" style="padding-top:30px"><div class="wrap">
+  <div class="alem rv">
+    <div>
+      <span class="eyebrow">Além do consultório</span>
+      <h2 class="h2">Palestras, e-books e <em>conteúdos</em>.</h2>
+      <p class="lead">O Wagner também leva a psicologia para eventos, livros e redes sociais. Tudo isso tem um espaço próprio.</p>
+      <ul>
+        <li><b>Palestras</b><span>Para empresas, escolas, congressos e comunidades</span></li>
+        <li><b>E-books</b><span>Do Culpado ao Capacitado e os próximos lançamentos</span></li>
+        <li><b>Conteúdos</b><span>Posts do Instagram sobre ansiedade, depressão, relações e mais</span></li>
+      </ul>
+      <a class="btn" href="trabalhos.html">Conhecer esses trabalhos <span class="arr">→</span></a>
+    </div>
+    <div class="colagem" aria-hidden="true">
+      <img class="c1" loading="lazy" src="assets/ebook.jpg" alt=""/>
+      <img class="c2" loading="lazy" src="assets/post-panico.jpg" alt=""/>
+      <img class="c3" loading="lazy" src="assets/post-amizade.jpg" alt=""/>
+      <div class="tag"><span><b>Palestras e eventos</b><small>Presencial ou online</small></span></div>
     </div>
   </div>
 </div></section>
@@ -502,7 +541,7 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
       <a class="brand" href="#top" style="color:#fff"><span class="psi">Ψ</span><span><b>Wagner de Souza Silva</b><small>Psicólogo Clínico · CRP 05/50640</small></span></a>
       <div class="crisis"><b>Em crise ou risco imediato?</b> Este site não substitui atendimento de urgência. No Brasil, ligue para o <b>CVV 188</b> (24h) ou SAMU 192.</div>
     </div>
-    <div><h4>Navegar</h4><a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#faq">Dúvidas</a></div>
+    <div><h4>Navegar</h4><a href="#ajuda">Como ajudo</a><a href="#sobre">Sobre</a><a href="#terapia">A terapia</a><a href="#faq">Dúvidas</a><a href="trabalhos.html">Palestras e conteúdos</a></div>
     <div><h4>Contato</h4><a href="#" onclick="openD();return false">Agendar pelo WhatsApp</a><a href="https://www.instagram.com/psicologowagnersilva/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@psicologowagnersilva" target="_blank" rel="noopener">Threads</a></div>
   </div>
   <div class="bot"><span>© 2026 Wagner de Souza Silva · Conteúdo em conformidade com o Código de Ética do CFP e a LGPD.</span><span>Psicologia baseada em evidências</span></div>
