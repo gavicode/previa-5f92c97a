@@ -1,0 +1,48 @@
+{
+ "updatedAt": "2026-12-20T23:50:00Z",
+ "exemplo": true,
+ "posts": [
+  {
+   "id": "Da048gVmXo7",
+   "link": "https://www.instagram.com/psicologowagnersilva/p/Da048gVmXo7/",
+   "img": "assets/post-panico.jpg",
+   "alt": "Post: O que você precisa saber sobre o ataque de pânico",
+   "type": "IMAGE"
+  },
+  {
+   "id": "DbcWuX6AnXt",
+   "link": "https://www.instagram.com/psicologowagnersilva/p/DbcWuX6AnXt/",
+   "img": "assets/post-depressao.jpg",
+   "alt": "Post: A depressão",
+   "type": "IMAGE"
+  },
+  {
+   "id": "DbBdCrekeV4",
+   "link": "https://www.instagram.com/psicologowagnersilva/p/DbBdCrekeV4/",
+   "img": "assets/post-amizade.jpg",
+   "alt": "Post: A ciência da amizade",
+   "type": "IMAGE"
+  },
+  {
+   "id": "Da376NRAA84",
+   "link": "https://www.instagram.com/psicologowagnersilva/p/Da376NRAA84/",
+   "img": "assets/post-balde.jpg",
+   "alt": "Post: A ciência por trás do balde de água fria",
+   "type": "IMAGE"
+  },
+  {
+   "id": "DayjjV2AAnr",
+   "link": "https://www.instagram.com/psicologowagnersilva/p/DayjjV2AAnr/",
+   "img": "assets/post-borderline.jpg",
+   "alt": "Post: Transtorno de personalidade borderline",
+   "type": "IMAGE"
+  },
+  {
+   "id": "DcATMK_ANL0",
+   "link": "https://www.instagram.com/psicologowagnersilva/p/DcATMK_ANL0/",
+   "img": "assets/post-timidez.jpg",
+   "alt": "Post: Timidez e introversão",
+   "type": "IMAGE"
+  }
+ ]
+}

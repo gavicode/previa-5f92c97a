@@ -330,6 +330,25 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
 .etica h3{font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--moss)}
 .etica ul{margin:0;padding-left:18px;color:var(--ink2)}.etica li{margin-bottom:8px}
 @media(max-width:900px){.etica{grid-template-columns:1fr;gap:16px}}
+
+/* loja */
+.aviso-ebook{font-size:13.5px;color:#cfe0d5!important;border-left:2px solid var(--lime);padding-left:12px;margin-top:14px}
+.compra{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:1px solid var(--line)}
+.compra div{padding:20px 18px 0 0}.compra div+div{padding-left:18px;border-left:1px solid var(--line)}
+.compra b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;color:var(--moss);line-height:1.1}
+.compra span{font-size:14px;color:var(--mut)}
+@media(max-width:900px){.compra{grid-template-columns:1fr 1fr;row-gap:18px}.compra div:nth-child(3){border-left:0;padding-left:0}}
+.politica{margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.politica summary{cursor:pointer;padding:20px 0;font-family:var(--serif);font-size:24px;list-style:none}
+.politica summary::-webkit-details-marker{display:none}
+.politica ul{margin:0 0 22px;padding-left:20px;color:var(--ink2)}.politica li{margin-bottom:8px}
+.breve{font-size:14px;color:var(--mut);margin-top:18px}
+.aceite{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink2);margin:0 0 14px;cursor:pointer}
+.aceite input{width:20px;height:20px;margin-top:1px;flex:none;accent-color:var(--moss)}
+.lerro{color:#a12b2b;font-size:14px;min-height:20px;margin:4px 0 0}
+.simul{font-size:13px;font-weight:600;color:#8a5a00;background:#fff4d6;border-radius:10px;padding:8px 12px}
+.qr{width:190px;height:190px;margin:16px auto;border-radius:14px;background:#fff;border:1px solid var(--line);background-image:repeating-linear-gradient(90deg,#0b1a13 0 8px,transparent 8px 16px),repeating-linear-gradient(0deg,#0b1a13 0 8px,transparent 8px 16px);background-blend-mode:difference;background-size:100% 100%;opacity:.85}
+.okt{font-family:var(--serif);font-size:32px;color:var(--moss);margin-bottom:8px}
 </style>
 </head>
 <body>
@@ -339,14 +358,14 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
 <header class="nav" id="nav">
   <div class="bar">
     <a class="brand" href="index.html"><span class="psi">Ψ</span><span><b>Wagner Silva</b><small>Psicólogo · CRP 05/50640</small></span></a>
-    <nav class="links"><a href="index.html">Terapia</a><a class="atual" href="#palestras">Palestras</a><a href="#ebooks">E-books</a><a href="#conteudos">Conteúdos</a></nav>
+    <nav class="links"><a href="index.html">Terapia</a><a class="atual" href="#palestras">Palestras</a><a href="#loja">Loja de e-books</a><a href="#conteudos">Conteúdos</a></nav>
     <button class="btn" onclick="openP()">Solicitar proposta <span class="arr">→</span></button>
     <button class="burger" aria-label="Menu" onclick="document.getElementById('mmenu').classList.toggle('on')">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
   <div class="mmenu" id="mmenu" onclick="if(event.target.tagName==='A')this.classList.remove('on')">
-    <a href="index.html">Terapia</a><a href="#palestras">Palestras</a><a href="#ebooks">E-books</a><a href="#conteudos">Conteúdos</a>
+    <a href="index.html">Terapia</a><a href="#palestras">Palestras</a><a href="#loja">Loja de e-books</a><a href="#conteudos">Conteúdos</a>
     <button class="btn" onclick="openP()">Solicitar proposta →</button>
   </div>
 </header>
@@ -362,11 +381,11 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
       <p class="lead rv d2">Palestras sobre saúde mental, e-books e conteúdos do psicólogo Wagner de Souza Silva, com a mesma base científica e o mesmo cuidado da clínica.</p>
       <div class="cta rv d3">
         <button class="btn" onclick="openP()">Solicitar proposta de palestra <span class="arr">→</span></button>
-        <a class="btn ghost" href="#ebooks">Ver e-books e conteúdos</a>
+        <a class="btn ghost" href="#loja">Ver a loja de e-books</a>
       </div>
       <div class="stats rv d3">
         <div><b>Palestras</b>presenciais ou online</div>
-        <div><b>E-books</b>para ler e aplicar</div>
+        <div><b>Loja</b>e-books com download na hora</div>
         <div><b>Conteúdos</b>no Instagram</div>
       </div>
     </div>
@@ -412,23 +431,43 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
   </div>
 </section>
 
-<!-- E-BOOKS -->
-<section id="ebooks"><div class="wrap">
+<!-- LOJA DE E-BOOKS -->
+<section id="loja"><div class="wrap">
   <div class="shead">
-    <div><span class="eyebrow rv">E-books</span><h2 class="h2 rv d1">Para ler e <em>aplicar</em>.</h2></div>
+    <div><span class="eyebrow rv">Loja de e-books</span><h2 class="h2 rv d1">Para ler e <em>aplicar</em>.</h2></div>
+    <p class="lead rv d2" style="max-width:430px">Compra pelo site, com Pix ou cartão. O download sai na hora e o link chega no seu e-mail.</p>
   </div>
-  <div class="ebook rv" style="margin-top:70px">
+  <div class="ebook rv">
     <div class="cover"><img loading="lazy" src="assets/ebook.jpg" alt="Capa do e-book Do Culpado ao Capacitado"/></div>
     <div style="position:relative">
       <span class="eyebrow">E-book do Wagner</span>
       <h3>Do Culpado ao Capacitado</h3>
       <p>Um guia acolhedor para líderes de ministérios de crianças e adolescentes. Ensina a compreender e apoiar, identificar padrões de comportamento, dialogar com os pais e aplicar ferramentas práticas, com base na psicologia.</p>
+      <p class="aviso-ebook">Material educativo para líderes e educadores. As citações bíblicas são escolha pessoal do autor e não fazem parte do método psicológico. O e-book não é terapia e não substitui psicoterapia ou avaliação individual.</p>
       <div class="price">
-        <div><small>Por apenas</small><b>R$ 29,90</b></div>
-        <a class="btn" href="https://go.hotmart.com/S104961315F" target="_blank" rel="noopener">Quero o e-book <span class="arr">→</span></a>
+        <div><small>Valor</small><b>R$ 29,90</b></div>
+        <button class="btn" type="button" onclick="openLoja('do-culpado-ao-capacitado')">Comprar e-book <span class="arr">→</span></button>
       </div>
     </div>
   </div>
+  <div class="compra rv">
+    <div><b>Pix ou cartão</b><span>Cartão em página segura do Asaas</span></div>
+    <div><b>Download na hora</b><span>E o link também no seu e-mail</span></div>
+    <div><b>Seu nome no arquivo</b><span>Exemplar pessoal</span></div>
+    <div><b>7 dias</b><span>Para pedir o reembolso</span></div>
+  </div>
+  <details class="politica rv">
+    <summary>Como funciona a compra e o reembolso</summary>
+    <ul>
+      <li>Os e-books são material educativo. Eles trazem informação baseada na psicologia e não substituem psicoterapia, avaliação ou acompanhamento individual.</li>
+      <li>Depois da confirmação do pagamento, você baixa o PDF na hora. O mesmo link chega no seu e-mail e vale por 7 dias, com até 5 downloads.</li>
+      <li>O arquivo leva seu nome em cada página. É para uso pessoal; não repasse nem publique.</li>
+      <li>Você pode pedir o reembolso em até 7 dias depois da compra, pelo link do e-mail, sem precisar explicar o motivo (Código de Defesa do Consumidor, art. 49). Com o reembolso, o link de download é desativado.</li>
+      <li>Pedimos nome, e-mail e CPF só para a cobrança e a entrega. O CPF vai para o Asaas, que processa o pagamento, e não fica guardado no site. Os dados do cartão são digitados só na página do Asaas.</li>
+      <li>O pagamento cai direto na conta do Wagner, no Asaas.</li>
+    </ul>
+  </details>
+  <p class="breve rv">Novos títulos entram aqui quando forem lançados.</p>
 </div></section>
 
 <!-- CONTEÚDOS -->
@@ -437,7 +476,7 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
     <div><span class="eyebrow rv">Conteúdos</span><h2 class="h2 rv d1">Psicologia que <em>cabe no seu dia</em>.</h2></div>
     <a class="btn ghost light rv d2" href="https://www.instagram.com/psicologowagnersilva/" target="_blank" rel="noopener">@psicologowagnersilva ↗</a>
   </div>
-  <div class="feed">
+  <div class="feed" id="feed">
     <a class="rv" href="https://www.instagram.com/psicologowagnersilva/p/Da048gVmXo7/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-panico.jpg" alt="Post: O que você precisa saber sobre o ataque de pânico"/></a>
     <a class="rv d1" href="https://www.instagram.com/psicologowagnersilva/p/DbcWuX6AnXt/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-depressao.jpg" alt="Post: A depressão"/></a>
     <a class="rv d2" href="https://www.instagram.com/psicologowagnersilva/p/DbBdCrekeV4/" target="_blank" rel="noopener"><img loading="lazy" src="assets/post-amizade.jpg" alt="Post: A ciência da amizade"/></a>
@@ -474,7 +513,7 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
       <a class="brand" href="index.html" style="color:#fff"><span class="psi">Ψ</span><span><b>Wagner de Souza Silva</b><small>Psicólogo Clínico · CRP 05/50640</small></span></a>
       <div class="crisis"><b>Em crise ou risco imediato?</b> Este site não substitui atendimento de urgência. No Brasil, ligue para o <b>CVV 188</b> (24h) ou SAMU 192.</div>
     </div>
-    <div><h4>Navegar</h4><a href="index.html">Terapia</a><a href="#palestras">Palestras</a><a href="#ebooks">E-books</a><a href="#conteudos">Conteúdos</a></div>
+    <div><h4>Navegar</h4><a href="index.html">Terapia</a><a href="#palestras">Palestras</a><a href="#loja">Loja de e-books</a><a href="#conteudos">Conteúdos</a></div>
     <div><h4>Contato</h4><a href="#" onclick="openD();return false">Agendar pelo WhatsApp</a><a href="https://www.instagram.com/psicologowagnersilva/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@psicologowagnersilva" target="_blank" rel="noopener">Threads</a></div>
   </div>
   <div class="bot"><span>© 2026 Wagner de Souza Silva · Conteúdo em conformidade com o Código de Ética do CFP e a LGPD.</span><span>Psicologia baseada em evidências</span></div>
@@ -501,6 +540,37 @@ footer .bot{display:flex;justify-content:space-between;gap:20px;padding-top:24px
 </aside>
 <div class="toast" id="toast"></div>
 
+
+
+<!-- Gaveta da loja -->
+<div class="scrim" id="scrimL" onclick="closeLoja()"></div>
+<aside class="drawer" id="drawerL" aria-label="Comprar e-book">
+  <div class="dh"><button class="closeX" onclick="closeLoja()" aria-label="Fechar">×</button><h3 id="lTitulo">Comprar e-book</h3><p>R$ 29,90 · download na hora</p></div>
+  <div class="db" id="lForm">
+    <div class="fld"><label for="lNome">Nome completo</label><input id="lNome" autocomplete="name"/></div>
+    <div class="fld"><label for="lEmail">E-mail</label><input id="lEmail" type="email" autocomplete="email" placeholder="O link do e-book chega aqui"/></div>
+    <div class="fld"><label for="lCpf">CPF</label><input id="lCpf" inputmode="numeric" placeholder="Exigido pelo Asaas para a cobrança"/></div>
+    <div class="fld"><label>Forma de pagamento</label><div class="chips" id="lMetodo"><button type="button" class="chip on" data-v="PIX">Pix</button><button type="button" class="chip" data-v="CREDIT_CARD">Cartão de crédito</button></div></div>
+    <label class="aceite"><input type="checkbox" id="lAceite1"/> <span>Entendo que o e-book é material educativo e não substitui psicoterapia.</span></label>
+    <label class="aceite"><input type="checkbox" id="lAceite2"/> <span>Li como funciona a compra e o reembolso de 7 dias.</span></label>
+    <p class="lerro" id="lErro" role="alert"></p>
+  </div>
+  <div class="db" id="lPix" hidden>
+    <p class="simul">Prévia: nenhum pagamento real.</p>
+    <div class="qr" aria-label="QR Code de exemplo"></div>
+    <div class="fld"><label>Pix copia e cola</label><input readonly value="00020126 SIMULACAO NAO PAGAR"/></div>
+    <p style="font-size:14px;color:var(--mut)">Assim que o Pix for confirmado, esta tela libera o download sozinha.</p>
+  </div>
+  <div class="db" id="lOk" hidden>
+    <h3 class="okt">Pagamento confirmado.</h3>
+    <p>Seu exemplar está pronto, com seu nome em cada página. O link também foi para o seu e-mail e vale por 7 dias.</p>
+    <a class="btn dark-btn" id="lBaixar" href="#" onclick="if(!this.dataset.url){toast('Prévia: aqui baixaria o PDF com o nome do comprador.');return false}">Baixar e-book <span class="arr">→</span></a>
+  </div>
+  <div class="df" id="lPe">
+    <button class="btn" id="lBtn" onclick="comprar()">Ir para o pagamento <span class="arr">→</span></button>
+    <small>Pagamento processado pelo Asaas. Seus dados servem só para a cobrança e a entrega (LGPD).</small>
+  </div>
+</aside>
 
 <!-- Gaveta de proposta de palestra -->
 <div class="scrim" id="scrimP" onclick="closeP()"></div>
@@ -574,6 +644,47 @@ function qnext(v){qs+=v;qi++;show(qi);
     else if(qs>=2){h.textContent="Vale abrir um espaço para você.";p.textContent="Alguns pontos merecem atenção. A terapia pode te ajudar a se entender melhor e a prevenir sobrecargas.";}
     else{h.textContent="Que bom que você está bem.";p.textContent="A terapia também é espaço de autoconhecimento e crescimento. A porta fica aberta quando quiser.";}}}
 function qreset(){qi=0;qs=0;show(0);}
+
+/* loja: CFG.lojaApi vazio = prévia (simula; não cobra ninguém) */
+CFG.lojaApi="";
+let LP={produto:"",metodo:"PIX"};
+document.getElementById('lMetodo').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;LP.metodo=b.dataset.v;document.querySelectorAll('#lMetodo .chip').forEach(c=>c.classList.toggle('on',c===b));});
+function openLoja(id){LP.produto=id;telaLoja('lForm');document.getElementById('mmenu').classList.remove('on');document.getElementById('drawerL').classList.add('on');document.getElementById('scrimL').classList.add('on');}
+function closeLoja(){document.getElementById('drawerL').classList.remove('on');document.getElementById('scrimL').classList.remove('on');}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLoja()});
+function telaLoja(id){for(const t of['lForm','lPix','lOk'])document.getElementById(t).hidden=t!==id;document.getElementById('lPe').hidden=id!=='lForm';}
+function cpfOk(c){const d=String(c).replace(/\D/g,'');if(d.length!==11||/^(\d)\1{10}$/.test(d))return false;const dv=n=>{let s=0;for(let i=0;i<n;i++)s+=+d[i]*(n+1-i);const r=s*10%11;return r===10?0:r};return dv(9)===+d[9]&&dv(10)===+d[10];}
+async function comprar(){
+  const v=id=>document.getElementById(id).value.trim(), erro=document.getElementById('lErro');
+  const dados={productId:LP.produto,name:v('lNome'),email:v('lEmail'),cpf:v('lCpf'),method:LP.metodo,acceptEducational:document.getElementById('lAceite1').checked,acceptTerms:document.getElementById('lAceite2').checked};
+  if(dados.name.length<3)return erro.textContent="Escreva seu nome completo.";
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(dados.email))return erro.textContent="Confira o e-mail.";
+  if(!cpfOk(dados.cpf))return erro.textContent="Confira o CPF.";
+  if(!dados.acceptEducational||!dados.acceptTerms)return erro.textContent="Marque as duas confirmações para continuar.";
+  erro.textContent="";
+  if(!CFG.lojaApi){
+    if(LP.metodo==='CREDIT_CARD'){toast("Prévia: aqui você iria para a página segura do Asaas para digitar o cartão.");setTimeout(()=>telaLoja('lOk'),1800);return;}
+    telaLoja('lPix');setTimeout(()=>telaLoja('lOk'),3500);return;
+  }
+  try{
+    const r=await fetch(CFG.lojaApi+'/pedidos',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(dados)});
+    const j=await r.json(); if(!r.ok)return erro.textContent="Não deu certo. Confira os dados e tente de novo.";
+    if(j.checkoutUrl&&/^https:\/\/(www\.)?(sandbox\.)?asaas\.com\//.test(j.checkoutUrl)){location.href=j.checkoutUrl;return;}
+    telaLoja('lPix');
+    const tick=setInterval(async()=>{const st=await(await fetch(CFG.lojaApi+'/pedidos/'+encodeURIComponent(j.statusToken))).json();
+      if(st.status==='PAID'&&st.downloadUrl){clearInterval(tick);const a=document.getElementById('lBaixar');a.href=st.downloadUrl;a.dataset.url='1';telaLoja('lOk');}},4000);
+  }catch(_){erro.textContent="Sem conexão. Tente de novo em instantes.";}
+}
+
+/* posts do Instagram: o servidor atualiza instagram/feed.json (6 últimos); sem ele, ficam os posts fixos */
+(async()=>{try{
+  const r=await fetch('instagram/feed.json',{cache:'no-store'}); if(!r.ok)return;
+  const {posts}=await r.json(); if(!Array.isArray(posts)||!posts.length)return;
+  const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const ok=posts.filter(p=>/^https:\/\/www\.instagram\.com\//.test(p.link)&&/^(ig\/\d+\.jpg|assets\/[\w-]+\.jpg)$/.test(p.img)).slice(0,6);
+  if(!ok.length)return;
+  document.getElementById('feed').innerHTML=ok.map((p,i)=>`<a class="rv in" href="${esc(p.link)}" target="_blank" rel="noopener"><img loading="lazy" src="${p.img.startsWith('ig/')?'instagram/':''}${esc(p.img)}" alt="${esc(p.alt)}"/></a>`).join('');
+}catch(_){}})();
 
 /* palestras */
 const TEMAS=[
